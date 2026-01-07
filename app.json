@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "kane-taxi-2023",
+    "slug": "kane-taxi-2023",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  },
+  "name": "kane-taxi-2023"
+}
